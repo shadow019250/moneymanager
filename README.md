@@ -2,7 +2,7 @@
 
 A browser-based tracker that helps students record pocket money and expenses, see where their money goes, and save towards a goal by a target date.
 
-Live app: [https://shadow019250.github.io/moneywise-tracker/]
+Live app: [https://shadow019250.github.io/moneymanager/]
 
 ## Features
 - Add entries with validation (date, in/out, category, amount, note)
