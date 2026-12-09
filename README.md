@@ -14,10 +14,17 @@ Live app: [https://shadow019250.github.io/moneywise-tracker/]
 - Works on laptop and phone, with light and dark mode
 
 ## Screenshots
-<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM" src="https://github.com/user-attachments/assets/781f72b5-170f-425d-bf3f-f9cf2fde16d8" />
-<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM (1)" src="https://github.com/user-attachments/assets/aaa1a673-c981-4943-a641-72869a32254d" />
-<img width="1912" height="911" alt="Screenshot 2026-12-09 121759" src="https://github.com/user-attachments/assets/75440dc3-8e29-4a22-a5b6-6ae37f04ac82" />
-<img width="1912" height="835" alt="Screenshot 2026-12-09 121741" src="https://github.com/user-attachments/assets/d7a42674-5a99-4d21-99bb-d486e9f594b4" />
+### Dashboard (laptop)
+<img width="1912" height="835" alt="Screenshot 2026-12-09 121741" src="https://github.com/user-attachments/assets/a3880770-6266-4e7e-9bd9-e7e4fddce348" />
+
+### Add entry (laptop)
+<img width="1912" height="911" alt="Screenshot 2026-12-09 121759" src="https://github.com/user-attachments/assets/3e8575aa-d83b-4993-abf5-5bf6d291f3dc" />
+
+### Dashboard (phone)
+<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM (1)" src="https://github.com/user-attachments/assets/f9fde212-1e21-4abf-8f7c-54cdb1cb7677" />
+
+### Add entry (phone)
+<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM" src="https://github.com/user-attachments/assets/20a6ccd2-31e6-4da1-8dea-11e4586238b0" />
 
 ## Tools used
 - AI tool: Claude (Anthropic), used to help write the code
