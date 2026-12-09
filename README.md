@@ -1,4 +1,4 @@
-# MoneyWise: Pocket Money and Savings Tracker
+# Money Manager: Pocket Money and Savings Tracker
 
 A browser-based tracker that helps students record pocket money and expenses, see where their money goes, and save towards a goal by a target date.
 
