@@ -15,16 +15,15 @@ Live app: [https://shadow019250.github.io/moneymanager/]
 
 ## Screenshots
 ### Dashboard (laptop)
-<img width="1912" height="835" alt="Screenshot 2026-12-09 121741" src="https://github.com/user-attachments/assets/a3880770-6266-4e7e-9bd9-e7e4fddce348" />
+
 
 ### Add entry (laptop)
-<img width="1912" height="911" alt="Screenshot 2026-12-09 121759" src="https://github.com/user-attachments/assets/3e8575aa-d83b-4993-abf5-5bf6d291f3dc" />
+
 
 ### Dashboard (phone)
-<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM (1)" src="https://github.com/user-attachments/assets/f9fde212-1e21-4abf-8f7c-54cdb1cb7677" />
+
 
 ### Add entry (phone)
-<img width="718" height="1600" alt="WhatsApp Image 2026-12-09 at 12 19 08 PM" src="https://github.com/user-attachments/assets/20a6ccd2-31e6-4da1-8dea-11e4586238b0" />
 
 ## Tools used
 - AI tool: Claude (Anthropic), used to help write the code
