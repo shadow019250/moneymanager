@@ -1,5 +1,5 @@
 const CATS={out:["Food and snacks","Travel","Books","Entertainment","Other"],in:["Pocket money","Gift","Other income"]};
-const KEY="moneywise.v1",GKEY="moneywise.goal.v1";
+const KEY="moneymanager.v1",GKEY="moneymanager.goal.v1";
 let entries=load(KEY,[]),goal=load(GKEY,null),editId=null;
 const $=id=>document.getElementById(id);
 function load(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
